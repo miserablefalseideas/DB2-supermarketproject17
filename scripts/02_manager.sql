@@ -1,0 +1,5 @@
+-- RUN AS: MANAGER_USER
+-- FILE:   02_manager.sql
+-- TEAM:   1 (1A)
+-- PARTS:  a, c
+-- STATUS: not started

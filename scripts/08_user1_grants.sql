@@ -1,0 +1,5 @@
+-- RUN AS: USER1
+-- FILE:   08_user1_grants.sql
+-- TEAM:   1 (1B)
+-- PARTS:  a  (part g query: Team 1 decides which file)
+-- STATUS: not started

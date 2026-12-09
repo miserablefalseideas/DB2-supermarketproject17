@@ -1,0 +1,5 @@
+-- RUN AS: USER1
+-- FILE:   07_views_trigger.sql
+-- TEAM:   2 (2A trigger, 2B views)
+-- PARTS:  h, k
+-- STATUS: not started

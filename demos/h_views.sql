@@ -1,0 +1,5 @@
+-- RUN AS: USER1
+-- FILE:   h_views.sql
+-- TEAM:   2 (2B)
+-- PARTS:  h
+-- STATUS: not started
