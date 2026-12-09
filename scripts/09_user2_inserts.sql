@@ -1,5 +1,0 @@
--- RUN AS: USER2
--- FILE:   09_user2_inserts.sql
--- TEAM:   2 (2B)
--- PARTS:  b
--- STATUS: not started

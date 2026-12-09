@@ -1,5 +1,1 @@
--- RUN AS: SYS
--- FILE:   01_dba.sql
--- TEAM:   1 (1A)
--- PARTS:  a
--- STATUS: not started
+

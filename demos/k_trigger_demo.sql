@@ -1,5 +1,0 @@
--- RUN AS: USER1 (INSERT/UPDATE), then SELECT log
--- FILE:   k_trigger_demo.sql
--- TEAM:   2 (2A)
--- PARTS:  k
--- STATUS: not started

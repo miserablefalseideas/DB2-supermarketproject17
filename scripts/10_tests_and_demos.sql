@@ -1,5 +1,0 @@
--- RUN AS: (each section says its account)
--- FILE:   10_tests_and_demos.sql
--- TEAM:   all
--- PARTS:  each team adds its own section
--- STATUS: not started

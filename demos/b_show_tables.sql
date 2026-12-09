@@ -1,5 +1,0 @@
--- RUN AS: USER1
--- FILE:   b_show_tables.sql
--- TEAM:   2
--- PARTS:  b
--- STATUS: not started
