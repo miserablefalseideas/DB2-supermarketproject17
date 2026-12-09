@@ -1,4 +1,3 @@
-# Normalize line endings so Windows (SQL Developer) and Linux (Docker/VS Code) users don't show fake diffs
 * text=auto
 *.png binary
 *.pdf binary
