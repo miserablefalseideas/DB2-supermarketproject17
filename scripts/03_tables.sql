@@ -27,7 +27,7 @@ create table Purchases (
     Total number(10,2) not null constraint ck_purchases_total check (Total > 0)
 );
 
-create table Purchases_Log (
+create table Purchases_LOG (
     LogID number constraint pk_purchases_log primary key,
     PurchaseID number not null,
     ActionType varchar2(10) not null constraint ck_purchases_log_action check (ActionType in ('INSERT', 'UPDATE')),

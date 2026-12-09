@@ -33,3 +33,21 @@ create or replace view v_purchases_summary as
      join products p
    on p.productid = pu.productid
     group by p.category;
+
+
+
+create or replace trigger TRG_PURCHASES_LOG
+after insert or update on Purchases
+for each row
+begin
+   if inserting then
+      insert into Purchases_Log (LogID, PurchaseID, ActionType)
+      values (PURCHASES_LOG_SEQ.NEXTVAL, :NEW.PurchaseID, 'INSERT');
+   elsif updating then
+      insert into Purchases_Log (LogID, PurchaseID, ActionType)
+      values (PURCHASES_LOG_SEQ.NEXTVAL, :NEW.PurchaseID, 'UPDATE');
+   end if;
+end;
+/
+
+select trigger_name, status from user_triggers;
