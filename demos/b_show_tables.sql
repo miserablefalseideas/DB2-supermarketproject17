@@ -1,5 +1,3 @@
--- RUN AS: USER1
-
 select *
   from products
  order by productid;

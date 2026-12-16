@@ -1,4 +1,3 @@
--- Run as USER1
 SET SERVEROUTPUT ON;
 DECLARE
     v_label VARCHAR2(20);

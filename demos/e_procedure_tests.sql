@@ -3,7 +3,6 @@ SELECT ProductID, Name, StockQuantity
 FROM   USER1.Products
 WHERE  ProductID IN (1, 2);
 
--- successful call
 BEGIN
     USER1.REGISTER_PURCHASE(1, 1, 5);
     COMMIT;
