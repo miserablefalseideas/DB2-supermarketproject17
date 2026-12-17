@@ -1,4 +1,4 @@
--- RUN AS: MANAGER_USER
+-- run as manager
 
 ALTER USER USER2 ACCOUNT LOCK;
 

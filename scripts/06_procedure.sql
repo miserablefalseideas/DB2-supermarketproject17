@@ -1,3 +1,5 @@
+-- run as user1
+
 CREATE OR REPLACE PROCEDURE REGISTER_PURCHASE(p_product_id  Products.ProductID%TYPE,
                                               p_customer_id Customers.CustomerID%TYPE,
                                               p_quantity    Purchases.Quantity%TYPE)

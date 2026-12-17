@@ -1,4 +1,4 @@
--- el code da bi3ml sequences and tables creation le temporary user esmo user1 haytms7 once en hamza basha ykhls shoghlo
+-- run as user1
 create sequence CUSTOMERS_SEQ start with 1 increment by 1 nocache;
 create sequence PRODUCTS_SEQ start with 1 increment by 1 nocache;
 create sequence PURCHASES_SEQ start with 1 increment by 1 nocache;

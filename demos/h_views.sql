@@ -1,3 +1,5 @@
+-- run as user1
+
 select *
   from v_purchases_details
  order by purchaseid;

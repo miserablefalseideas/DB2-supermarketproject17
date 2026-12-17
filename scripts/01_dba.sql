@@ -1,4 +1,4 @@
--- RUN AS: SYS
+-- run as sys
 
 CREATE ROLE MANAGER_ROLE;
 

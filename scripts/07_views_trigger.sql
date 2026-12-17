@@ -1,6 +1,5 @@
--- RUN AS: USER1
+-- run as user1
 
--- View 1: Purchase details with Customer Name, Product Name, and Category
 create or replace view v_purchases_details as
    select pu.purchaseid,
           pu.purchasedate,
@@ -17,7 +16,7 @@ create or replace view v_purchases_details as
      join products p
    on p.productid = pu.productid;
 
--- View 2: Summary per Product Category
+
 create or replace view v_purchases_summary as
    select p.category,
           count(pu.purchaseid) as numpurchases,

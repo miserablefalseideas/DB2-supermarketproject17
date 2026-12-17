@@ -1,4 +1,4 @@
--- RUN AS: USER1
+-- run as user1
 
 GRANT CREATE SESSION TO USER2;
 
@@ -9,7 +9,7 @@ GRANT SELECT ON Customers TO USER2;
 
 GRANT SELECT, INSERT, UPDATE ON Purchases TO USER2;
 
--- as on the general roles
+
 GRANT SELECT ON Purchases_LOG TO USER2;
 
 GRANT SELECT ON PURCHASES_SEQ TO USER2;

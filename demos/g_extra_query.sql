@@ -1,3 +1,5 @@
+-- run as user1
+
 SELECT c.CustomerID,c.Name AS CustomerName,c.Phone,COUNT(pu.PurchaseID) AS PurchaseCount,NVL(SUM(pu.Quantity), 0) AS TotalItemsBought,NVL(SUM(pu.Total), 0) AS TotalSpending
 FROM Customers c
 LEFT JOIN Purchases pu

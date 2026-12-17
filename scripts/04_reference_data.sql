@@ -1,7 +1,5 @@
--- RUN AS: USER1
+-- run as user1
 
--- 6 Products across 3 categories (Dairy, Bakery, Beverages)
--- Product 1 has high stock (200) for success tests; Product 2 has low stock (3) for -20001 failure tests
 insert into products (
    productid,
    name,
@@ -80,7 +78,9 @@ insert into products (
      4.50,
      150 );
 
--- 5 Customers (unique Phone numbers)
+
+
+
 insert into customers (
    customerid,
    name,

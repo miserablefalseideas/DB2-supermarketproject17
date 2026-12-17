@@ -1,8 +1,4 @@
--- RUN AS: USER2
-
--- 5 valid purchases covering all 3 categories, 4 customers, and all 3 Part f labels:
--- Quantity >= 10 (BULK PURCHASE), 2-9 (REGULAR), = 1 (SINGLE ITEM)
--- Total = Quantity * Price of each product
+-- run as user2
 
 insert into user1.purchases (
    purchaseid,

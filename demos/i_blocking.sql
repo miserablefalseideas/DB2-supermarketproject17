@@ -1,8 +1,8 @@
-UPDATE Purchases SET Quantity = Quantity WHERE PurchaseID = 1; -- 1) USER1
+UPDATE Purchases SET Quantity = Quantity WHERE PurchaseID = 1; -- 1) user1
 
-UPDATE USER1.Purchases SET Quantity = Quantity WHERE PurchaseID = 1; -- 2) USER2
+UPDATE USER1.Purchases SET Quantity = Quantity WHERE PurchaseID = 1; -- 2) user2
 
-SELECT username,  -- 3) SYS_PDB
+SELECT username,  -- 3,5) sys
        sid,
        serial#,
        event,
@@ -18,6 +18,6 @@ FROM   v$session
 WHERE  username IN ('USER1', 'USER2')
 ORDER  BY username, sid;
 
-COMMIT; -- 4) USER1
+COMMIT; -- 4) user1
 
-COMMIT;
+COMMIT; 

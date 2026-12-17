@@ -1,5 +1,5 @@
+-- run as user1
 
--- RUN AS: USER1
  CREATE OR REPLACE FUNCTION FN_AVG_CATEGORY_TOTAL ( p_category Products.Category%TYPE)
  RETURN NUMBER
  AS
@@ -9,7 +9,7 @@
  return v_avg;
  END;
 /
------------------------------------------------------------
+
  
  CREATE OR REPLACE FUNCTION FN_CUSTOMER_SPENDING (p_customer_id Customers.CustomerID%TYPE)
  RETURN NUMBER
@@ -21,7 +21,7 @@
  END;
 /
  
------------------------------------------
+
  CREATE OR REPLACE FUNCTION FN_BEST_SELLING_PRODUCT
  RETURN Products.Name%TYPE
  AS
